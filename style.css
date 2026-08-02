@@ -1,0 +1,79 @@
+/* Google Font Import (Digital/Modern look er jonno) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Full Screen Center Setup & Gradient Background */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    overflow: hidden;
+}
+
+/* Glassmorphism Clock Container */
+.clock-container {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+/* Clock Flexbox Setup */
+.clock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Prottekta Time Unit Element (Hr, Min, Sec) */
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 10px;
+}
+
+/* Time Numbers Style */
+.time-box span:first-child {
+    font-size: 80px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+    min-width: 100px;
+    text-align: center;
+}
+
+/* Small Label (Hours, Minutes, Seconds) Style */
+.label {
+    font-size: 14px;
+    color: #00e5ff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-top: -5px;
+}
+
+/* Colon (:) Style */
+.colon {
+    font-size: 65px;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 25px;
+    animation: blink 1s infinite; /* Dot gulo blink korbe real clock er moto */
+}
+
+/* Colon Blinking Animation */
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
